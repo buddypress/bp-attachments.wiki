@@ -1,7 +1,3 @@
-
-hackerone https://hackerone.com/juno_hacker
-
-
 BP Attachments is a "feature as a plugin" component to help other components deal with attachments.
 For the "once upon a time": see [ticket 5429](https://buddypress.trac.wordpress.org/ticket/5429)
 
